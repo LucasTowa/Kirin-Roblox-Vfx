@@ -5,7 +5,7 @@
     </Properties>
     <Item class="Folder" referent="1">
       <Properties>
-        <string name="Name">1_mover_para_ReplicatedStorage</string>
+        <string name="Name">1_move_to_ReplicatedStorage</string>
       </Properties>
       <Item class="Folder" referent="2">
         <Properties>
@@ -1028,7 +1028,7 @@ return Tela
     </Item>
     <Item class="Folder" referent="9">
       <Properties>
-        <string name="Name">2_mover_para_ServerScriptService</string>
+        <string name="Name">2_move_to_ServerScriptService</string>
       </Properties>
       <Item class="Script" referent="10">
         <Properties>
@@ -1122,7 +1122,7 @@ end)
     </Item>
     <Item class="Folder" referent="11">
       <Properties>
-        <string name="Name">3_mover_para_StarterPlayerScripts</string>
+        <string name="Name">3_move_to_StarterPlayerScripts</string>
       </Properties>
       <Item class="LocalScript" referent="12">
         <Properties>
