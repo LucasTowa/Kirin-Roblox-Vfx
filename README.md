@@ -1,4 +1,4 @@
-# Kiro: Lightning Dragon Ultimate for Roblox
+# Kirin: Lightning Dragon Ultimate for Roblox
 
 ![Kirin Bootleg model](previa/modelo.png)
 
