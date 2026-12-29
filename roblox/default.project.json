@@ -1,0 +1,8 @@
+{ "name": "Kiro", "tree": { "$className": "DataModel",
+  "ReplicatedStorage": { "$className": "ReplicatedStorage", "Kiro": { "$path": "src/ReplicatedStorage/Kiro" } },
+  "ServerScriptService": { "$className": "ServerScriptService", "KiroServidor": { "$path": "src/ServerScriptService/KiroServidor.server.luau" } },
+  "StarterPlayer": { "$className": "StarterPlayer", "StarterPlayerScripts": { "$className": "StarterPlayerScripts", "KiroCliente": { "$path": "src/StarterPlayerScripts/KiroCliente.client.luau" } } },
+  "Lighting": { "$className": "Lighting", "$properties": { "ClockTime": 18.4, "Brightness": 1.6, "Ambient": [0.22,0.25,0.36], "OutdoorAmbient": [0.3,0.34,0.48] } },
+  "Workspace": { "$className": "Workspace", "$properties": { "StreamingEnabled": false },
+    "Chao": { "$className": "Part", "$properties": { "Anchored": true, "Locked": true, "Size": [1200,8,1200], "Position": [0,-4,0], "Color": [0.25,0.28,0.33] } },
+    "Nascer": { "$className": "SpawnLocation", "$properties": { "Anchored": true, "Size": [10,1,10], "Position": [0,0.5,0] } } } } }

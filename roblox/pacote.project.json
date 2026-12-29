@@ -1,0 +1,4 @@
+{ "name": "Kiro_Scripts", "tree": { "$className": "Folder",
+  "1_mover_para_ReplicatedStorage": { "$className": "Folder", "Kiro": { "$path": "src/ReplicatedStorage/Kiro" } },
+  "2_mover_para_ServerScriptService": { "$className": "Folder", "KiroServidor": { "$path": "src/ServerScriptService/KiroServidor.server.luau" } },
+  "3_mover_para_StarterPlayerScripts": { "$className": "Folder", "KiroCliente": { "$path": "src/StarterPlayerScripts/KiroCliente.client.luau" } } } }
