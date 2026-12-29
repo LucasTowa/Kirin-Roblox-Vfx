@@ -1,6 +1,6 @@
 # Kiro: Lightning Dragon Ultimate for Roblox
 
-![Kiro model](previa/modelo.png)
+![Kirin Bootleg model](previa/modelo.png)
 
 **An ultimate move inspired by Sasuke's Kirin from *Naruto*.** Raise your hand, storm clouds gather, and a lightning dragon dives onto the target.
 
